@@ -1,0 +1,251 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: white;
+}
+
+/* NAVBAR - Floating Buttons */
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(11, 18, 32, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 10px 30px;
+    border-radius: 40px;
+    z-index: 999;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #00eaff;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    background: linear-gradient(90deg, #00eaff, #0077ff);
+    color: #0b1220;
+    box-shadow: 0 0 15px #00eaff;
+    transform: scale(1.1);
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 120px 10% 80px 10%;
+    flex-wrap: nowrap;
+    gap: 40px;
+}
+
+.hero-left {
+    max-width: 500px;
+}
+
+/* SMALL INTRO */
+.small-intro {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+/* MAIN TITLE */
+.main-title {
+    font-size: 42px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0;
+    animation: glow 2s infinite alternate;
+}
+
+/* Glow Animation */
+@keyframes glow {
+    from {
+        color: #00eaff;
+        text-shadow: 0 0 5px #00eaff, 0 0 10px #00eaff, 0 0 20px #0077ff;
+    }
+    to {
+        color: #4da6ff;
+        text-shadow: 0 0 10px #4da6ff, 0 0 20px #4da6ff, 0 0 40px #0066ff;
+    }
+}
+
+/* DESCRIPTION */
+.hero-desc {
+    margin-top: 20px;
+    color: #c5c5c5;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+.cta-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #0b1220;
+    background: linear-gradient(90deg, #00eaff, #0077ff);
+    transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00eaff;
+}
+
+/* HERO IMAGE - CIRCULAR */
+.hero-right img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(0, 170, 255, 0.4);
+}
+
+/* SKILLS */
+.skills {
+    padding: 80px 10%;
+}
+
+.skills h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #00eaff;
+}
+
+.skill {
+    margin-bottom: 30px;
+}
+
+.skill p {
+    margin-bottom: 8px;
+}
+
+.bar {
+    height: 12px;
+    background: #1c2436;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: #00eaff;
+    border-radius: 20px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 30px;
+    color: #00eaff;
+}
+
+/* SOCIAL BUTTONS */
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    color: white;
+}
+
+.social-btn i {
+    font-size: 20px;
+}
+
+/* COLORS */
+.social-btn.whatsapp { background: #25d366; }
+.social-btn.facebook { background: #3b5998; }
+.social-btn.instagram { background: #e4405f; }
+
+.social-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(0,255,255,0.5);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #080f1a;
+    color: #888;
+}
+
+/* MOBILE FIX */
+@media(max-width:768px){
+    .hero {
+        flex-direction: row;       /* keep text + image side by side */
+        flex-wrap: nowrap;         /* no stacking */
+        justify-content: space-around;
+        align-items: center;
+        text-align: left;
+        padding: 60px 5%;
+        gap: 15px;
+    }
+
+    .hero-left {
+        max-width: 50%;
+        font-size: 14px;
+    }
+
+    .hero-left .main-title {
+        font-size: 24px;
+        line-height: 1.2;
+    }
+
+    .hero-left .hero-desc {
+        font-size: 12px;
+    }
+
+    .hero-right img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .cta-btn {
+        font-size: 12px;
+        padding: 10px 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .social-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
